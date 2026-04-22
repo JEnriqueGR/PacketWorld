@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="472.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="packetWorld.AsociarUnidadesController">
+    <children>
+
+    <Pane prefHeight="45.0" prefWidth="600.0" style="-fx-background-color: #287328;" />
+
+    <Label layoutX="145.0" layoutY="181.0" text="Unidad" />
+
+    <Label layoutX="384.0" layoutY="181.0" text="Conductor" />
+
+    <Button layoutX="467.0" layoutY="421.0" mnemonicParsing="false" onAction="#clicBtnGuardar" prefHeight="27.0" prefWidth="100.0" text="Guardar" />
+
+    <Button layoutX="378.0" layoutY="421.0" mnemonicParsing="false" onAction="#clicBtnCancelar" prefHeight="27.0" prefWidth="75.0" text="Cancelar" />
+      <ComboBox fx:id="cbUnidad" layoutX="94.0" layoutY="232.0" prefHeight="27.0" prefWidth="161.0" />
+      <ComboBox fx:id="cbConductor" layoutX="346.0" layoutY="232.0" prefHeight="27.0" prefWidth="161.0" />
+
+    </children>
+</AnchorPane>

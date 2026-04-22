@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="421.0" prefWidth="630.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="packetWorld.MotivoBajaUnidadController">
+    <children>
+
+    <Pane prefHeight="45.0" prefWidth="642.0" style="-fx-background-color: #287328;" />
+
+    <Label layoutX="28.0" layoutY="103.0" text="Motivo" />
+
+    <TextField fx:id="tfBaja" alignment="TOP_LEFT" layoutX="28.0" layoutY="131.0" prefHeight="198.0" prefWidth="560.0" promptText="Escriba aquí el motivo de la baja" />
+
+    <Button layoutX="474.0" layoutY="344.0" mnemonicParsing="false" onAction="#clicBtnConfirmar" prefHeight="39.0" prefWidth="115.0" text="Confirmar" />
+
+    <Button layoutX="337.0" layoutY="344.0" mnemonicParsing="false" onAction="#clicBtnCancelar" prefHeight="39.0" prefWidth="107.0" text="Cancelar" />
+
+    </children>
+</AnchorPane>

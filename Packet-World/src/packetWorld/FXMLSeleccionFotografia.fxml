@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="500.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/8" fx:controller="packetWorld.FXMLSeleccionFotografiaController">
+   <children>
+      <ImageView fx:id="ivFoto" fitHeight="216.0" fitWidth="296.0" layoutX="102.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true" />
+      <Button layoutX="173.0" layoutY="260.0" mnemonicParsing="false" onAction="#clickSeleccionar" text="Seleccionar Foto" />
+      <Button layoutX="341.0" layoutY="329.0" mnemonicParsing="false" onAction="#clickSubir" prefHeight="39.0" prefWidth="115.0" text="Subir Foto" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="472.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="packetWorld.XMLAdminEnvioController">
+   <children>
+      <Button layoutX="337.0" layoutY="68.0" mnemonicParsing="false" onAction="#ClickIDRegistrar" prefHeight="39.0" prefWidth="139.0" text="Registrar" />
+      <Button layoutX="485.0" layoutY="68.0" mnemonicParsing="false" onAction="#ClickIDActualizar" prefHeight="39.0" prefWidth="139.0" text="Actualizar" />
+      <TableView fx:id="TabProf" layoutX="26.0" layoutY="136.0" prefHeight="296.0" prefWidth="746.0">
+        <columns>
+          <TableColumn fx:id="colNumGuia" prefWidth="112.0" text="Num. Guía" />
+          <TableColumn fx:id="colNomCl" prefWidth="109.0" text="Nombre dest." />
+            <TableColumn fx:id="colApt" prefWidth="117.0" text="ApellidoPat" />
+            <TableColumn fx:id="colAmat" prefWidth="132.0" text="ApellidoMat" />
+            <TableColumn fx:id="colDirEnv" prefWidth="167.0" text="Dirección env." />
+            <TableColumn fx:id="colEstatus" prefWidth="108.0" text="Estatus" />
+        </columns>
+      </TableView>
+      <ComboBox fx:id="cbActEstatus" layoutX="632.0" layoutY="68.0" prefHeight="39.0" prefWidth="139.0" promptText="Act. Estatus" />
+      <ComboBox fx:id="cbConductor" layoutX="182.0" layoutY="68.0" prefHeight="39.0" prefWidth="139.0" promptText="Conductor" />
+   </children>
+</AnchorPane>

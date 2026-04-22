@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="472.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="packetWorld.FormularioPaqueteController">
+    <children>
+
+    <Pane prefHeight="45.0" prefWidth="600.0" style="-fx-background-color: #287328;" />
+
+    <Label layoutX="28.0" layoutY="86.0" text="Descripción" />
+
+    <TextField fx:id="tfDescripcion" alignment="TOP_LEFT" layoutX="28.0" layoutY="113.0" prefHeight="78.0" prefWidth="569.0" promptText="Inserte aquí la descripción del paquete" />
+
+    <Label layoutX="24.0" layoutY="210.0" text="Peso (Kg)" />
+
+    <TextField fx:id="tfPeso" layoutX="24.0" layoutY="234.0" promptText="20" />
+
+    <TextField fx:id="tfAlto" layoutX="209.0" layoutY="233.0" promptText="23" />
+
+    <Label layoutX="209.0" layoutY="209.0" text="Alto (cm)" />
+
+    <Label layoutX="402.0" layoutY="209.0" text="Ancho (cm)" />
+
+    <TextField fx:id="tfAncho" layoutX="402.0" layoutY="233.0" promptText="26" />
+
+    <Button layoutX="467.0" layoutY="421.0" mnemonicParsing="false" onAction="#clicBtnGuardar" prefHeight="27.0" prefWidth="100.0" text="Guardar" />
+
+    <Button layoutX="353.0" layoutY="421.0" mnemonicParsing="false" onAction="#clicBtnCancelar" prefHeight="39.0" prefWidth="100.0" text="Cancelar" />
+      <TextField fx:id="tfProf" layoutX="24.0" layoutY="308.0" promptText="21" />
+      <Label layoutX="24.0" layoutY="284.0" text="Profundidad (cm)" />
+      <ComboBox fx:id="cbNumGuia" layoutX="209.0" layoutY="310.0" prefHeight="27.0" prefWidth="161.0" />
+      <Label layoutX="209.0" layoutY="285.0" text="Envio" />
+
+    </children>
+</AnchorPane>

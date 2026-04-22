@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="421.0" prefWidth="630.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="packetWorld.FormularioUnidadesController">
+    <children>
+
+    <Pane prefHeight="45.0" prefWidth="600.0" style="-fx-background-color: #287328;" />
+
+    <Label layoutX="28.0" layoutY="103.0" text="Marca" />
+
+    <TextField fx:id="tfMarca" layoutX="28.0" layoutY="131.0" promptText="Toyota" />
+
+    <Label layoutX="28.0" layoutY="187.0" text="Modelo" />
+
+    <TextField fx:id="tfModelo" layoutX="28.0" layoutY="211.0" promptText="Corolla" />
+
+    <TextField fx:id="tfA" layoutX="213.0" layoutY="210.0" promptText="2000" />
+
+    <Label layoutX="213.0" layoutY="186.0" text="Año" />
+
+    <Label layoutX="406.0" layoutY="186.0" text="VIN" />
+
+    <TextField fx:id="tfVIN" layoutX="406.0" layoutY="210.0" promptText="TC20" />
+
+    <Label layoutX="369.0" layoutY="105.0" text="T. Unidad" />
+
+    <ComboBox fx:id="cbTUnidad" layoutX="369.0" layoutY="130.0" prefHeight="27.0" prefWidth="161.0" />
+
+    <Button layoutX="474.0" layoutY="344.0" mnemonicParsing="false" onAction="#clicBtnGuardar" prefHeight="27.0" prefWidth="100.0" text="Guardar" />
+
+    <Button layoutX="369.0" layoutY="344.0" mnemonicParsing="false" onAction="#clicBtnCancelar" prefHeight="27.0" prefWidth="75.0" text="Cancelar" />
+
+    </children>
+</AnchorPane>

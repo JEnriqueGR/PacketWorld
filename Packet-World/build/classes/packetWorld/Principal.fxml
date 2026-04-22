@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="packetWorld.PrincipalController">
+   <children>
+      <Button fx:id="BntAdmCol" layoutX="52.0" layoutY="206.0" mnemonicParsing="false" onAction="#clickIrAdminColaboradores" text="Adm. Colaboradores" />
+      <Label layoutX="52.0" layoutY="124.0" text="Rol: " />
+      <Label fx:id="lbRol" layoutX="85.0" layoutY="124.0" text="RolDelColaborador" />
+      <Label layoutX="52.0" layoutY="151.0" text="No. de personal:" textFill="#777777">
+         <font>
+            <Font size="13" />
+         </font>
+      </Label>
+      <Label fx:id="lbNoPersonal" layoutX="150.0" layoutY="151.0" text="NoPersonalDelColaborador" textFill="#555555">
+         <font>
+            <Font size="13" />
+         </font>
+      </Label>
+      <Label fx:id="lbNombreCompleto" layoutX="52.0" layoutY="94.0" text="Nombre ApellidoP ApellidoM" textFill="#001F77">
+         <font>
+            <Font name="System Bold" size="20" />
+         </font>
+      </Label>
+      <Label layoutX="52.0" layoutY="43.0" text="Bienvenido(a)" textFill="#333333">
+         <font>
+            <Font name="System Bold" size="16" />
+         </font>
+      </Label>
+      <Button fx:id="BntAdmClie" layoutX="252.0" layoutY="206.0" mnemonicParsing="false" onAction="#clickIrAdminClientes" text="Adm. Clientes" />
+      <Button fx:id="BntAdmUni" layoutX="403.0" layoutY="206.0" mnemonicParsing="false" onAction="#clickIrAdminUnidades" text="Adm. Unidades" />
+      <Button fx:id="BntAdmSuc" layoutX="52.0" layoutY="266.0" mnemonicParsing="false" onAction="#clickIrAdminSucursales" text="Adm. Sucursales" />
+      <Button fx:id="BntCrrSe" layoutX="399.0" layoutY="322.0" mnemonicParsing="false" onAction="#clickCerrarSesion" text="Cerrar Sesión" />
+      <Button fx:id="BntAdmEnv" layoutX="246.0" layoutY="266.0" mnemonicParsing="false" onAction="#clickIrAdminEnvios" prefHeight="39.0" prefWidth="134.0" text="Adm. Envios" />
+      <Button fx:id="BntAdmPaquetes" layoutX="402.0" layoutY="266.0" mnemonicParsing="false" onAction="#clickIrAdminPaquetes" prefHeight="39.0" prefWidth="152.0" text="Adm. Paquetes" />
+      <ImageView fx:id="ivFoto" fitHeight="130.0" fitWidth="152.0" layoutX="388.0" layoutY="29.0" pickOnBounds="true" preserveRatio="true" />
+   </children>
+</AnchorPane>
